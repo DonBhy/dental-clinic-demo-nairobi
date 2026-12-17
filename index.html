@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Zuri Dental Studio — Dentist in Westlands, Nairobi | Your Perfect Smile</title>
+<meta name="description" content="Private dental clinic in Westlands, Nairobi. Braces & clear aligners, implants, whitening, veneers, root canal and gentle family & kids dentistry. Book on WhatsApp." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#f5f9f8; --bg2:#eef5f3; --surface:#ffffff; --surface2:#e9f4f1;
+  --ink:#0e2f35; --muted:#47666b; --faint:#7d9a9e;
+  --teal:#0d7a76; --teal-dark:#095e5b; --teal-bright:#13a198;
+  --mint:#ddefec; --mint2:#cdeae5;
+  --sun:#e8a33d; --line:#d8e7e3;
+  --wa:#1faa55; --wa-dark:#178a43;
+  --shadow:0 18px 44px rgba(9,60,58,.12);
+  --shadow-sm:0 8px 22px rgba(9,60,58,.09);
+  --radius:20px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0a1e21; --bg2:#0d262a; --surface:#102b2f; --surface2:#14343a;
+    --ink:#e9f4f1; --muted:#a9c4bf; --faint:#7fa09b;
+    --teal:#2bb3aa; --teal-dark:#7fd4cc; --teal-bright:#35c2b8;
+    --mint:#14343a; --mint2:#1a423f;
+    --line:#1f4249; --shadow:0 18px 44px rgba(0,0,0,.4); --shadow-sm:0 8px 22px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important; transition:none!important} }
+body{margin:0;font-family:"DM Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16.5px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Sora",sans-serif;line-height:1.14;margin:0;letter-spacing:-.01em}
+img{max-width:100%;display:block}
+a{color:var(--teal)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:"Sora";font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--teal-bright);border-radius:2px}
+.sec-head{max-width:640px;margin-bottom:36px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head.center .eyebrow::after{content:"";width:26px;height:2px;background:var(--teal-bright);border-radius:2px}
+.sec-head h2{font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:700;margin:10px 0 12px}
+.sec-head p{color:var(--muted);margin:0}
+section{padding:76px 0}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:"Sora";font-weight:700;font-size:.95rem;padding:14px 24px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s ease, background .15s ease, box-shadow .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 10px 24px rgba(13,122,118,.28)}
+.btn-teal:hover{background:var(--teal-dark)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px rgba(31,170,85,.28)}
+.btn-wa:hover{background:var(--wa-dark)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+.btn-white{background:#fff;color:var(--teal-dark)}
+/* topbar + nav */
+.topbar{background:var(--teal-dark);color:#e6f4f1;font-size:.85rem}
+@media (prefers-color-scheme: dark){ .topbar{background:#07181a} }
+.topbar .wrap{display:flex;gap:22px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+.topbar span{display:inline-flex;gap:7px;align-items:center}
+.topbar a{color:#fff;font-weight:600;text-decoration:none}
+header.site{position:sticky;top:0;z-index:60;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.logo-mark{width:44px;height:44px;border-radius:13px;background:var(--teal);display:grid;place-items:center;flex:none}
+.logo b{font-family:"Sora";font-size:1.16rem;display:block;line-height:1.05}
+.logo small{color:var(--muted);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
+.nav-links a:hover{color:var(--teal)}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.burger{display:none;background:var(--surface);border:1px solid var(--line);border-radius:11px;width:44px;height:44px;cursor:pointer;place-items:center}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:14px 0 18px}
+.mobile-menu a{display:block;padding:10px 2px;color:var(--ink);text-decoration:none;font-weight:600;border-bottom:1px dashed var(--line)}
+.mobile-menu a:last-of-type{border:0}
+.mobile-menu.open{display:block}
+/* hero */
+.hero{padding:54px 0 70px;background:linear-gradient(180deg,var(--bg2),var(--bg));overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.2vw,3.7rem);font-weight:800;margin:14px 0 18px}
+.hero h1 .hl{color:var(--teal)}
+.hero p.lede{font-size:1.13rem;color:var(--muted);max-width:34rem;margin:0 0 26px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.hero-points{display:flex;gap:20px;flex-wrap:wrap;font-size:.92rem;font-weight:600}
+.hero-points span{display:inline-flex;gap:7px;align-items:center}
+.tick{color:var(--teal-bright);font-weight:800}
+.hero-media{position:relative}
+.hero-img{border-radius:190px 190px 26px 26px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/4.4}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.float-card{position:absolute;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);padding:12px 16px;display:flex;gap:11px;align-items:center}
+.float-card b{font-family:"Sora";display:block;line-height:1.2;font-size:.98rem}
+.float-card small{color:var(--muted);font-size:.8rem}
+.fc-rating{top:26px;left:-24px}
+.fc-next{bottom:30px;right:-14px}
+.stars{color:var(--sun);letter-spacing:2px;font-size:.85rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center}
+.stat b{font-family:"Sora";font-size:1.7rem;color:var(--teal);display:block;line-height:1.1}
+.stat span{color:var(--muted);font-size:.86rem;font-weight:600}
+/* insurance strip */
+.insurers{padding:26px 0;border-bottom:1px solid var(--line)}
+.insurers .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.insurers p{margin:0;font-weight:700;font-family:"Sora";font-size:.86rem;color:var(--muted)}
+.chip{border:1px solid var(--line);background:var(--surface);padding:7px 15px;border-radius:999px;font-weight:700;font-size:.86rem}
+/* template treatments trio */
+.trio{background:var(--teal-dark);color:#eafaf6}
+@media (prefers-color-scheme: dark){ .trio{background:#0d2f33} }
+.trio .sec-head h2{color:#fff}
+.trio .sec-head p{color:#bfe0da}
+.trio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.trio-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:28px}
+.trio-card .ic{width:56px;height:56px;border-radius:16px;background:var(--teal-bright);display:grid;place-items:center;margin-bottom:16px}
+.trio-card h3{color:#fff;font-size:1.16rem;margin-bottom:8px}
+.trio-card p{color:#c4e4de;margin:0 0 14px;font-size:.96rem}
+.trio-card a{color:#8fe3d8;font-weight:700;text-decoration:none;font-family:"Sora";font-size:.9rem}
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:9px}
+.svc .ic{width:50px;height:50px;border-radius:14px;background:var(--mint);display:grid;place-items:center}
+.svc h3{font-size:1.08rem}
+.svc p{color:var(--muted);margin:0;font-size:.95rem;flex:1}
+.svc .price{font-family:"Sora";font-weight:700;color:var(--teal)}
+.svc .price small{color:var(--faint);font-weight:600;font-family:"DM Sans"}
+/* why / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.split-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
+.split h2{font-size:clamp(1.6rem,3.2vw,2.3rem);margin:10px 0 14px}
+.split p{color:var(--muted)}
+.checks{list-style:none;padding:0;margin:18px 0 6px;display:grid;gap:10px}
+.checks li{display:flex;gap:11px;align-items:flex-start;font-weight:550}
+.checks .tick{flex:none;width:24px;height:24px;border-radius:50%;background:var(--mint);display:grid;place-items:center;font-size:.8rem;margin-top:1px}
+.bars{margin-top:26px;display:grid;gap:18px}
+.bar label{display:flex;justify-content:space-between;font-family:"Sora";font-weight:600;font-size:.92rem;margin-bottom:7px}
+.bar label output{color:var(--teal)}
+.track{height:9px;background:var(--mint);border-radius:99px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--teal-bright);border-radius:99px;transition:width 1.1s ease}
+/* before after */
+.ba-sec{background:var(--bg2)}
+.ba{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);max-width:860px;margin:0 auto;aspect-ratio:16/10.5;touch-action:none;user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .before{filter:sepia(.55) saturate(.65) brightness(.86)}
+.ba .after-wrap{position:absolute;inset:0;overflow:hidden}
+.ba .handle{position:absolute;top:0;bottom:0;width:3px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15);z-index:3}
+.ba .knob{position:absolute;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:var(--teal-dark);display:grid;place-items:center;font-weight:800;box-shadow:var(--shadow-sm);z-index:4;font-size:.95rem}
+.ba-tag{position:absolute;top:14px;z-index:3;background:rgba(8,40,42,.72);color:#fff;font-family:"Sora";font-size:.74rem;font-weight:700;letter-spacing:.1em;padding:6px 12px;border-radius:99px}
+.ba-note{text-align:center;color:var(--muted);font-size:.88rem;margin-top:14px}
+/* aligners + kids bands */
+.band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.collage{display:grid;grid-template-columns:1.25fr 1fr;gap:14px}
+.collage img{border-radius:var(--radius);width:100%;height:100%;object-fit:cover;box-shadow:var(--shadow-sm)}
+.collage .tall{aspect-ratio:4/4.6}
+.collage .stack{display:grid;gap:14px}
+.collage .stack img{aspect-ratio:4/2.6}
+/* pricing */
+.toggle{display:inline-flex;background:var(--mint);border-radius:999px;padding:5px;gap:4px;margin-bottom:30px}
+.toggle button{border:0;background:transparent;font-family:"Sora";font-weight:700;padding:9px 20px;border-radius:999px;cursor:pointer;color:var(--ink);font-size:.9rem}
+.toggle button.on{background:var(--teal);color:#fff}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:30px;display:flex;flex-direction:column}
+.plan.pop{border:2px solid var(--teal);box-shadow:var(--shadow);position:relative}
+.plan .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--teal);color:#fff;font-family:"Sora";font-size:.74rem;font-weight:700;letter-spacing:.08em;padding:6px 14px;border-radius:99px;text-transform:uppercase;white-space:nowrap}
+.plan h3{font-size:1.05rem;color:var(--muted);font-family:"DM Sans";font-weight:700}
+.plan .amount{font-family:"Sora";font-size:2.3rem;font-weight:800;margin:8px 0 2px}
+.plan .amount small{font-size:.95rem;color:var(--muted);font-weight:600}
+.plan .sub{color:var(--faint);font-size:.88rem;margin-bottom:18px}
+.plan ul{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px;flex:1}
+.plan li{display:flex;gap:10px;font-size:.95rem}
+.plan .btn{justify-content:center}
+.price-list{margin-top:52px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:8px 28px}
+.price-row{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px dashed var(--line);align-items:baseline}
+.price-row:last-child{border:0}
+.price-row b{font-family:"Sora";font-size:.99rem}
+.price-row p{margin:2px 0 0;color:var(--muted);font-size:.88rem}
+.price-row .pr{font-family:"Sora";font-weight:700;color:var(--teal);white-space:nowrap}
+.pay-note{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;font-size:.9rem;color:var(--muted);align-items:center}
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.doc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.doc img{width:100%;aspect-ratio:4/3.6;object-fit:cover;object-position:top}
+.doc .body{padding:22px}
+.doc h3{font-size:1.1rem}
+.doc .role{color:var(--teal);font-weight:700;font-size:.88rem;font-family:"Sora"}
+.doc p{color:var(--muted);font-size:.93rem;margin:9px 0 0}
+/* testimonials */
+.testi-sec{background:var(--bg2)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.testi{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:13px}
+.testi p{margin:0;color:var(--ink)}
+.testi .who{display:flex;gap:12px;align-items:center;margin-top:auto}
+.avatar{width:46px;height:46px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-family:"Sora";font-weight:700;flex:none}
+.testi .who b{display:block;font-family:"Sora";font-size:.95rem;line-height:1.25}
+.testi .who small{color:var(--muted)}
+/* faq */
+.faq{max-width:780px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.faq-q{width:100%;background:none;border:0;padding:19px 22px;display:flex;justify-content:space-between;gap:14px;align-items:center;font-family:"Sora";font-weight:600;font-size:1rem;color:var(--ink);cursor:pointer;text-align:left}
+.faq-q .chev{transition:transform .2s;color:var(--teal);flex:none}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 22px 20px;color:var(--muted)}
+.faq-item.open .faq-a{display:block}
+/* booking */
+.book{background:var(--teal-dark);color:#eafaf6}
+@media (prefers-color-scheme: dark){ .book{background:#0d2f33} }
+.book-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px}
+.book h2{color:#fff;font-size:clamp(1.7rem,3.4vw,2.4rem);margin:10px 0 14px}
+.book .eyebrow{color:#8fe3d8}
+.book p{color:#c2e2dc}
+.book-info{display:grid;gap:16px;margin-top:26px}
+.book-info div{display:flex;gap:13px;align-items:flex-start}
+.book-info b{font-family:"Sora";color:#fff;display:block}
+.book-info span{color:#c2e2dc;font-size:.95rem}
+.form-card{background:var(--surface);color:var(--ink);border-radius:24px;padding:28px;box-shadow:var(--shadow)}
+.form-card h3{font-size:1.2rem;margin-bottom:4px}
+.form-card>p{color:var(--muted);margin:0 0 18px;font-size:.93rem}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.f-grid .full{grid-column:1/-1}
+label.fl{display:grid;gap:6px;font-weight:600;font-size:.88rem}
+input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--teal-bright);border-color:transparent}
+.form-card .btn{width:100%;justify-content:center;margin-top:16px}
+.form-ok{display:none;background:var(--mint);border:1px solid var(--mint2);border-radius:14px;padding:14px 16px;margin-top:14px;font-size:.93rem}
+.form-ok.show{display:block}
+/* footer */
+footer{padding:54px 0 90px;background:var(--bg)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h4{font-size:.95rem;margin-bottom:13px}
+footer a{color:var(--muted);text-decoration:none;display:block;padding:3px 0;font-size:.94rem}
+footer a:hover{color:var(--teal)}
+footer p{color:var(--muted);font-size:.94rem}
+.foot-bottom{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--faint);font-size:.86rem}
+/* whatsapp float */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:70;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px rgba(23,138,67,.4);text-decoration:none}
+.wa-float:hover{background:var(--wa-dark)}
+@media (max-width:960px){
+  .hero-grid,.split,.book-grid{grid-template-columns:1fr}
+  .hero-img{aspect-ratio:4/3.2}
+  .fc-rating{left:8px}.fc-next{right:8px}
+  .trio-grid,.svc-grid,.plans,.team-grid,.testi-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+  .burger{display:grid}
+  .nav-cta .btn{padding:11px 17px}
+}
+@media (max-width:600px){
+  .nav-cta .btn{padding:10px 15px;font-size:.82rem;white-space:nowrap}
+  .logo small{display:none}
+  .logo b{font-size:1.02rem}
+  .topbar{font-size:.8rem}
+  section{padding:56px 0}
+  .trio-grid,.svc-grid,.plans,.team-grid,.testi-grid,.f-grid{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center}
+  .topbar .hide-s{display:none}
+  .collage{grid-template-columns:1fr}
+  .price-list{padding:4px 18px}
+  .price-row{flex-direction:column;gap:3px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><b style="font-family:Sora">Location:</b>&nbsp;Riverside Drive, Westlands, Nairobi</span>
+    <span class="hide-s"><b style="font-family:Sora">Hours:</b>&nbsp;Mon–Fri 8:00–18:00 · Sat 9:00–16:00</span>
+    <span><b style="font-family:Sora">Call:</b>&nbsp;<a href="tel:+254140889797">+254 140 889797</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav">
+      <a class="logo" href="#top" aria-label="Zuri Dental Studio home">
+        <span class="logo-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-1.5-1.3-3-2-4.9-2C4 1.2 2.4 3.4 2.4 6.1c0 4.6 2 6.4 2.7 10.1.3 1.9.6 4.3 2 4.3 1.7 0 1.5-3.1 4.9-3.1s3.2 3.1 4.9 3.1c1.4 0 1.7-2.4 2-4.3.7-3.7 2.7-5.5 2.7-10.1 0-2.7-1.6-4.9-4.7-4.9-1.9 0-3.4.7-4.9 2Z" fill="#fff"/></svg></span>
+        <span><b>Zuri Dental Studio</b><small>Westlands · Nairobi</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#treatments">Treatments</a>
+        <a href="#why">Why Zuri</a>
+        <a href="#prices">Prices</a>
+        <a href="#team">Our Dentists</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-teal" href="#book">Book Appointment</a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#treatments">Treatments</a>
+      <a href="#why">Why Zuri</a>
+      <a href="#prices">Prices</a>
+      <a href="#team">Our Dentists</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#book">Book Appointment</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO — follows the template: "Your perfect smile / We improve dental health & enhance smiles" -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Your perfect smile</span>
+        <h1>We improve dental health &amp; <span class="hl">enhance smiles</span></h1>
+        <p class="lede">You can trust our expertise to provide exceptional dental care tailored to your unique needs and goals — gentle, honest and right here in Westlands, Nairobi.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-wa" href="#book"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg> Book on WhatsApp</a>
+          <a class="btn btn-ghost" href="#prices">See Prices in KES</a>
+        </div>
+        <div class="hero-points">
+          <span><span class="tick">✓</span> Same-week appointments</span>
+          <span><span class="tick">✓</span> M-Pesa &amp; insurance accepted</span>
+          <span><span class="tick">✓</span> Pain-free promise</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="hero-img"><img src="assets/hero-smile.jpg" alt="Smiling patient sitting in the dental chair at Zuri Dental Studio, Nairobi" /></div>
+        <div class="float-card fc-rating">
+          <div><span class="stars" aria-hidden="true">★★★★★</span><b>4.9 / 5 rating</b><small>from 480+ Google reviews</small></div>
+        </div>
+        <div class="float-card fc-next">
+          <div><b>Next available: Today</b><small>Call or WhatsApp to confirm your slot</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b><span data-count="12">0</span>+</b><span>Years serving Nairobi</span></div>
+      <div class="stat"><b><span data-count="8500">0</span>+</b><span>Smiles treated</span></div>
+      <div class="stat"><b><span data-count="1400">0</span>+</b><span>Braces &amp; aligner cases</span></div>
+      <div class="stat"><b><span data-count="98">0</span>%</b><span>Patients who'd recommend us</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="insurers">
+  <div class="wrap">
+    <p>We work with:</p>
+    <span class="chip">SHA</span><span class="chip">Britam</span><span class="chip">AAR</span><span class="chip">Jubilee</span><span class="chip">Madison</span><span class="chip">CIC</span><span class="chip">Old Mutual</span><span class="chip">M-Pesa</span>
+  </div>
+</div>
+
+<!-- TEMPLATE TRIO: Get to know some treatments -->
+<section class="trio" id="treatments" style="padding-top:64px">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" style="color:#8fe3d8">Get to know some treatments</span>
+      <h2>Specialist care, under one roof</h2>
+      <p>The three treatments our patients ask for most — done by specialists, with the price confirmed before we start.</p>
+    </div>
+    <div class="trio-grid">
+      <article class="trio-card">
+        <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.5c-1.3-1.1-2.6-1.7-4.2-1.7C5.2 2.8 3.8 4.6 3.8 7c0 3.9 1.7 5.4 2.3 8.6.3 1.6.5 3.6 1.7 3.6 1.4 0 1.3-2.6 4.2-2.6s2.8 2.6 4.2 2.6c1.2 0 1.4-2 1.7-3.6.6-3.2 2.3-4.7 2.3-8.6 0-2.4-1.4-4.2-4-4.2-1.6 0-2.9.6-4.2 1.7Z"/></svg></div>
+        <h3>Prosthetics — Crowns &amp; Implants</h3>
+        <p>Replace missing teeth and rebuild broken ones with natural-looking crowns, bridges and implants that let you eat and smile with confidence.</p>
+        <a href="#prices">From KES 100,000 →</a>
+      </article>
+      <article class="trio-card">
+        <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div>
+        <h3>Whitening</h3>
+        <p>Painless laser whitening that lifts years of tea, coffee and wine stains in a single visit — with an immediate, visible result before you leave.</p>
+        <a href="#whitening">From KES 35,000 →</a>
+      </article>
+      <article class="trio-card">
+        <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c8 0 16-6.5 16-16-6 0-10 1.5-12.5 4C5 10.5 4 14 4 20Z"/><path d="M4 20c2-5 5-9 9-12"/></svg></div>
+        <h3>Periodontics — Gum Care</h3>
+        <p>Bleeding or swollen gums are an early warning sign. Our periodontist treats gum disease early, protecting the teeth you already have.</p>
+        <a href="#book">Book a gum check →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ALL SERVICES -->
+<section>
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Why smile</span>
+      <h2>Everything your smile needs</h2>
+      <p>Transparent starting prices in shillings. Your exact quote is confirmed after your check-up — before any treatment begins.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0d7a76" stroke-width="1.8" stroke-linejoin="round"><path d="M12 4.5c-1.3-1.1-2.6-1.7-4.2-1.7C5.2 2.8 3.8 4.6 3.8 7c0 3.9 1.7 5.4 2.3 8.6.3 1.6.5 3.6 1.7 3.6 1.4 0 1.3-2.6 4.2-2.6s2.8 2.6 4.2 2.6c1.2 0 1.4-2 1.7-3.6.6-3.2 2.3-4.7 2.3-8.6 0-2.4-1.4-4.2-4-4.2-1.6 0-2.9.6-4.2 1.7Z"/></svg></div><h3>Check-up, Cleaning &amp; Polishing</h3><p>Full examination, digital X-rays, scale &amp; polish and a personal care plan. The visit every smile should start with.</p><span class="price">KES 6,500 <small>/ visit</small></span></article>
+      <article class="svc"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0d7a76" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 14.5c1.2 1.4 2.6 2 4 2s2.8-.6 4-2"/><path d="M9 9.5h.01M15 9.5h.01" stroke-width="2.6"/></svg></div><h3>Braces &amp; Clear Aligners</h3><p>Metal, ceramic and nearly invisible transparent aligners for teens and adults — with monthly payment plans.</p><span class="price">KES 75,000 <small>one jaw · 150,000 both</small></span></article>
+      <article class="svc"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0d7a76" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l1.7 4.6L18 9.3l-4.3 1.7L12 15.6l-1.7-4.6L6 9.3l4.3-1.7L12 3Z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/></svg></div><h3>Whitening &amp; Veneers</h3><p>Laser whitening and porcelain veneers / contact lenses for a complete smile makeover that still looks like you.</p><span class="price">KES 35,000 <small>whitening · veneers from 45,000/tooth</small></span></article>
+      <article class="svc"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0d7a76" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg></div><h3>Root Canal Treatment</h3><p>Save a painful or infected tooth with gentle, microscope-guided root canal therapy — most cases in one or two visits.</p><span class="price">From KES 28,000</span></article>
+      <article class="svc"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0d7a76" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20.5S3.5 15.4 3.5 9.6C3.5 6.8 5.6 5 8 5c1.6 0 3.1.9 4 2.3C12.9 5.9 14.4 5 16 5c2.4 0 4.5 1.8 4.5 4.6 0 5.8-8.5 10.9-8.5 10.9Z"/></svg></div><h3>Kids &amp; Family Dentistry</h3><p>Friendly, unhurried first visits for children, plus check-ups for the whole family in one trip to Westlands.</p><span class="price">KES 4,500 <small>/ child check-up</small></span></article>
+      <article class="svc"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0d7a76" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><h3>Dental Emergencies</h3><p>Toothache, a broken tooth or a knocked-out tooth? WhatsApp us — we keep same-day emergency slots every day we open.</p><span class="price">Same-day <small>slots daily</small></span></article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY SMILE — template section with quality bars -->
+<section class="band" id="why" style="padding-top:0;border:0;background:transparent">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-img"><img src="assets/dentist-treating.jpg" alt="Dentist at Zuri Dental Studio gently treating a patient in Nairobi" /></div>
+      <div>
+        <span class="eyebrow">Why smile</span>
+        <h2>Keeping teeth healthy and achieving a beautiful smile</h2>
+        <p>Many Nairobi patients tell us they delayed the dentist for years because they feared pain — or a surprise bill. We built Zuri around fixing both: gentle techniques, honest quotes in writing, and appointments that start on time.</p>
+        <ul class="checks">
+          <li><span class="tick">✓</span> Written quote before treatment — no surprise bills</li>
+          <li><span class="tick">✓</span> Pain-free promise: numbing gel before every injection</li>
+          <li><span class="tick">✓</span> Specialists for braces, implants and gum care in-house</li>
+          <li><span class="tick">✓</span> Free parking, and we're 5 minutes from Sarit Centre</li>
+        </ul>
+        <div class="bars">
+          <div class="bar"><label>Quality in health care <output>96%</output></label><div class="track"><div class="fill" data-w="96"></div></div></div>
+          <div class="bar"><label>Access guarantee — seen within the week <output>94%</output></label><div class="track"><div class="fill" data-w="94"></div></div></div>
+          <div class="bar"><label>Transparent pricing, agreed up front <output>98%</output></label><div class="track"><div class="fill" data-w="98"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHITENING BEFORE/AFTER -->
+<section class="ba-sec" id="whitening">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Tooth whitening</span>
+      <h2>Painless laser whitening — immediate &amp; efficient result</h2>
+      <p>Drag the handle to preview the kind of difference one 60-minute whitening visit makes.</p>
+    </div>
+    <div class="ba" id="baBox" role="slider" aria-label="Whitening before and after preview slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55" tabindex="0">
+      <img class="before" src="assets/whitening-mirror.jpg" alt="" />
+      <div class="after-wrap" id="baAfter"><img src="assets/whitening-mirror.jpg" alt="Patient admiring her brighter smile in a mirror after whitening at Zuri Dental Studio" /></div>
+      <span class="ba-tag" style="left:14px">BEFORE</span>
+      <span class="ba-tag" style="right:14px">AFTER</span>
+      <div class="handle" id="baHandle"></div>
+      <div class="knob" id="baKnob">⇔</div>
+    </div>
+    <p class="ba-note">Illustrative preview using a photo effect. Your dentist will confirm the shade we can safely achieve at your check-up. Whitening KES 35,000 · Veneers &amp; porcelain contact lenses from KES 45,000 per tooth.</p>
+    <div style="text-align:center;margin-top:18px"><a class="btn btn-teal" href="#book">Book a Whitening Visit</a></div>
+  </div>
+</section>
+
+<!-- ALIGNERS -->
+<section>
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">Nearly invisible</span>
+        <h2>Orthodontics with innovative transparent aligners</h2>
+        <p>Straighten your teeth without everyone at work knowing. Clear aligners are removable for meals and meetings, and most of our adult cases finish in 9–15 months. Prefer braces? Metal braces are KES 75,000 for one jaw and KES 150,000 for both, payable monthly.</p>
+        <ul class="checks">
+          <li><span class="tick">✓</span> Free smile assessment &amp; 3D outcome preview</li>
+          <li><span class="tick">✓</span> Monthly payment plans — no lump sum needed</li>
+          <li><span class="tick">✓</span> For teens and adults, including wedding &amp; graduation timelines</li>
+        </ul>
+        <div style="margin-top:22px"><a class="btn btn-teal" href="#book">Get a Free Smile Assessment</a></div>
+      </div>
+      <div class="split-img"><img src="assets/braces-smile.jpg" alt="Young patient smiling confidently with braces at Zuri Dental Studio" /></div>
+    </div>
+  </div>
+</section>
+
+<!-- KIDS & FAMILY -->
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div class="collage">
+        <img class="tall" src="assets/kids-chair.jpg" alt="Young girl having a relaxed dental check-up in a blue dental chair" />
+        <div class="stack">
+          <img src="assets/family-smile.jpg" alt="Nairobi family smiling together with healthy teeth" />
+          <img src="assets/kids-checkup.jpg" alt="Young boy during a gentle children's dental examination" />
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow">Kids &amp; family</span>
+        <h2>First visits children actually enjoy</h2>
+        <p>No rushing, no scary words, and a parent in the room at all times. We see children from age 3, check the whole family in one trip, and remind you before every 6-month visit so small problems never become big bills.</p>
+        <ul class="checks">
+          <li><span class="tick">✓</span> Child check-up, clean &amp; fluoride — KES 4,500</li>
+          <li><span class="tick">✓</span> Saturday morning family slots</li>
+          <li><span class="tick">✓</span> School dental reports for Westlands &amp; Kileleshwa schools</li>
+        </ul>
+        <div style="margin-top:22px"><a class="btn btn-ghost" href="#prices">See Family Plan ↓</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING — template "Choose the plan" -->
+<section id="prices">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Choose the plan</span>
+      <h2>Choose the right plan for you</h2>
+      <p>Explore the benefits of affordable expert access with our packages — or simply pay per visit. Either way, the price is agreed before we begin.</p>
+    </div>
+    <div style="text-align:center">
+      <div class="toggle" role="group" aria-label="Billing period">
+        <button id="tgMonthly" class="on" type="button">Monthly</button>
+        <button id="tgAnnual" type="button">Annual — 2 months free</button>
+      </div>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <h3>Started package</h3>
+        <div class="amount">KES <span data-m="3500" data-a="35000">3,500</span><small class="per"> / month</small></div>
+        <p class="sub">For one adult who wants check-ups covered.</p>
+        <ul>
+          <li><span class="tick">✓</span> 2 consultations a year</li>
+          <li><span class="tick">✓</span> 2 cleans &amp; polishes a year</li>
+          <li><span class="tick">✓</span> Annual digital X-rays</li>
+          <li><span class="tick">✓</span> 10% off fillings &amp; restoration</li>
+          <li><span class="tick">✓</span> Priority WhatsApp booking</li>
+        </ul>
+        <a class="btn btn-ghost" href="#book">Choose Started</a>
+      </article>
+      <article class="plan pop">
+        <span class="badge">Most popular</span>
+        <h3>Medium package</h3>
+        <div class="amount">KES <span data-m="5500" data-a="55000">5,500</span><small class="per"> / month</small></div>
+        <p class="sub">For adults planning whitening or restorative work.</p>
+        <ul>
+          <li><span class="tick">✓</span> Everything in Started</li>
+          <li><span class="tick">✓</span> 1 whitening session a year</li>
+          <li><span class="tick">✓</span> 15% off root canal treatment</li>
+          <li><span class="tick">✓</span> 15% off wisdom tooth extraction</li>
+          <li><span class="tick">✓</span> Free emergency consultation</li>
+        </ul>
+        <a class="btn btn-teal" href="#book">Choose Medium</a>
+      </article>
+      <article class="plan">
+        <h3>Family / VIP package</h3>
+        <div class="amount">KES <span data-m="9500" data-a="95000">9,500</span><small class="per"> / month</small></div>
+        <p class="sub">Two adults + two children, fully covered basics.</p>
+        <ul>
+          <li><span class="tick">✓</span> Everything in Medium, for the family</li>
+          <li><span class="tick">✓</span> Kids' check-ups, cleans &amp; fluoride included</li>
+          <li><span class="tick">✓</span> 20% off braces &amp; aligners</li>
+          <li><span class="tick">✓</span> Saturday priority slots</li>
+          <li><span class="tick">✓</span> Annual family smile report</li>
+        </ul>
+        <a class="btn btn-ghost" href="#book">Choose Family / VIP</a>
+      </article>
+    </div>
+
+    <div class="price-list" aria-label="Treatment price list">
+      <div class="price-row"><div><b>Consultation &amp; check-up</b><p>Examination, diagnosis and written treatment plan</p></div><span class="pr">KES 2,500</span></div>
+      <div class="price-row"><div><b>Cleaning, scaling &amp; polishing</b><p>Full-mouth clean with polish and fluoride</p></div><span class="pr">KES 6,500</span></div>
+      <div class="price-row"><div><b>Laser teeth whitening</b><p>Single 60-minute session</p></div><span class="pr">KES 35,000</span></div>
+      <div class="price-row"><div><b>Braces</b><p>Metal braces, monthly reviews included</p></div><span class="pr">KES 75,000 one jaw · 150,000 both</span></div>
+      <div class="price-row"><div><b>Dental implant + crown</b><p>Implant fixture KES 100,000 + crown KES 50,000</p></div><span class="pr">KES 150,000 total</span></div>
+      <div class="price-row"><div><b>Root canal treatment</b><p>Depends on tooth — confirmed after X-ray</p></div><span class="pr">From KES 28,000</span></div>
+      <div class="price-row"><div><b>Porcelain veneer</b><p>Per tooth, including lab work</p></div><span class="pr">From KES 45,000</span></div>
+    </div>
+    <div class="pay-note"><span>Pay with M-Pesa, card or insurance.</span><span>·</span><span>Braces &amp; implants payable in monthly instalments.</span><span>·</span><span>Written quote before every treatment.</span></div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="band" id="team">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Meet the team</span>
+      <h2>Our dentists</h2>
+      <p>Specialists who explain every step in plain language — English, Kiswahili or Sheng, your choice.</p>
+    </div>
+    <div class="team-grid">
+      <article class="doc">
+        <img src="assets/dr-lead.jpg" alt="Dr. Sarah Wanjiru, lead dentist and periodontist at Zuri Dental Studio" />
+        <div class="body"><h3>Dr. Sarah Wanjiru</h3><span class="role">Lead Dentist · Periodontist (Gum Specialist)</span><p>14 years in practice, specialising in gum care and full smile rehabilitation. Leads every complex case at Zuri.</p></div>
+      </article>
+      <article class="doc">
+        <img src="assets/dentist-portrait.jpg" alt="Dr. Grace Achieng, cosmetic dentist at Zuri Dental Studio" />
+        <div class="body"><h3>Dr. Grace Achieng</h3><span class="role">Cosmetic Dentist · Whitening &amp; Veneers</span><p>Known for natural-looking veneers and gentle whitening. If you want a makeover that still looks like you, book Dr. Achieng.</p></div>
+      </article>
+      <article class="doc">
+        <img src="assets/dentist-man.jpg" alt="Dr. David Otieno, orthodontist and implantologist at Zuri Dental Studio" />
+        <div class="body"><h3>Dr. David Otieno</h3><span class="role">Orthodontist · Braces, Aligners &amp; Implants</span><p>Has completed 1,400+ braces and aligner cases across Nairobi, plus implant surgery with a gentle, unhurried approach.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-sec" id="reviews">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Patient stories</span>
+      <h2>What Nairobi says about us</h2>
+      <p><span class="stars">★★★★★</span>&nbsp; 4.9 average from 480+ Google reviews</p>
+    </div>
+    <div class="testi-grid">
+      <article class="testi"><span class="stars">★★★★★</span><p>"I avoided dentists for six years because of a bad experience elsewhere. At Zuri they numbed me before the injection — I felt nothing. My root canal was done in two visits and the price never changed from the quote."</p><div class="who"><span class="avatar">WM</span><div><b>Wanjiru M.</b><small>Root canal · Kileleshwa</small></div></div></article>
+      <article class="testi"><span class="stars">★★★★★</span><p>"Got clear aligners before my wedding. They showed me a 3D preview of my final smile at the first visit, and I paid monthly through M-Pesa. Eleven months later my photos speak for themselves."</p><div class="who"><span class="avatar">BK</span><div><b>Brian K.</b><small>Clear aligners · Westlands</small></div></div></article>
+      <article class="testi"><span class="stars">★★★★★</span><p>"My 5-year-old used to cry at the word 'dentist'. Now she asks when her next visit is. They let me sit with her the whole time, and our family plan covers all four of us — no surprise bills."</p><div class="who"><span class="avatar">FA</span><div><b>Faith A.</b><small>Family plan · Lavington</small></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Good to know</span>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      <div class="faq-item"><button class="faq-q" type="button">Do you accept insurance and SHA?<span class="chev">▾</span></button><div class="faq-a">Yes — we work with SHA and most private insurers including Britam, AAR, Jubilee, Madison, CIC and Old Mutual. Bring your card or policy number and we'll confirm your cover before treatment, so you know exactly what (if anything) you'll pay yourself.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Can I pay for braces or implants in instalments?<span class="chev">▾</span></button><div class="faq-a">Yes. Braces (KES 75,000 one jaw / KES 150,000 both) and implants (KES 100,000 + KES 50,000 crown) can be spread across your treatment in monthly M-Pesa payments, agreed in writing at the start. Care-plan members get a further 20% off braces and aligners.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Will it hurt?<span class="chev">▾</span></button><div class="faq-a">Our pain-free promise: numbing gel before every injection, gentle techniques, and you can raise a hand at any time and we'll stop. Most whitening, cleaning and aligner patients feel nothing at all; for surgical work we plan proper pain relief for afterwards too.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Where are you, and is there parking?<span class="chev">▾</span></button><div class="faq-a">We're on Riverside Drive, Westlands — about 5 minutes from Sarit Centre — with free secure parking for patients. Matatu routes 23 and 119 stop nearby, and there's a boda stage at the gate.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">I have a dental emergency today. What do I do?<span class="chev">▾</span></button><div class="faq-a">WhatsApp or call +254 140 889797 right away — we hold same-day emergency slots every day we open. For a knocked-out tooth, hold it by the crown (not the root), keep it in milk or inside your cheek, and get to us within the hour for the best chance of saving it.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="book-grid">
+      <div>
+        <span class="eyebrow">Book a visit</span>
+        <h2>Book a visit on WhatsApp</h2>
+        <p>Tell us what you need and pick a time. We'll open WhatsApp with your details already filled in — just press send, and we'll confirm your slot.</p>
+        <div class="book-info">
+          <div><span aria-hidden="true">◆</span><div><b>Visit us</b><span>Riverside Drive, Westlands, Nairobi — free parking</span></div></div>
+          <div><span aria-hidden="true">◆</span><div><b>Opening hours</b><span>Mon–Fri 8:00–18:00 · Sat 9:00–16:00 · Sun: emergencies only</span></div></div>
+          <div><span aria-hidden="true">◆</span><div><b>Call / WhatsApp</b><span>+254 140 889797 · hello@zuridental.co.ke (demo)</span></div></div>
+          <div><span aria-hidden="true">◆</span><div><b>Find us</b><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Riverside+Drive+Westlands+Nairobi" target="_blank" rel="noopener" style="color:#8fe3d8;font-weight:700">Open in Google Maps →</a></span></div></div>
+        </div>
+      </div>
+      <div class="form-card">
+        <h3>Request an appointment</h3>
+        <p>No account, no card — we confirm every booking personally on WhatsApp.</p>
+        <form id="bookForm">
+          <div class="f-grid">
+            <label class="fl">Your name<input required id="fName" type="text" placeholder="e.g. Mary Njeri" autocomplete="name" /></label>
+            <label class="fl">Phone / WhatsApp<input required id="fPhone" type="tel" placeholder="07XX XXX XXX" autocomplete="tel" /></label>
+            <label class="fl">Treatment
+              <select id="fTreat">
+                <option>Check-up &amp; cleaning</option><option>Braces / clear aligners</option><option>Teeth whitening</option><option>Veneers / smile makeover</option><option>Implant / missing tooth</option><option>Root canal / toothache</option><option>Kids / family visit</option><option>Gum care</option><option>Emergency</option>
+              </select>
+            </label>
+            <label class="fl">Preferred date<input id="fDate" type="date" /></label>
+            <label class="fl full">Anything we should know? (optional)<textarea id="fNote" rows="2" placeholder="e.g. Sensitive teeth, nervous patient, insurance with Britam…"></textarea></label>
+          </div>
+          <button class="btn btn-wa" type="submit"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg> Send via WhatsApp</button>
+          <div class="form-ok" id="formOk">✓ Opening WhatsApp with your booking details — just press send there and we'll confirm your slot shortly.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="margin-bottom:12px"><span class="logo-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-1.5-1.3-3-2-4.9-2C4 1.2 2.4 3.4 2.4 6.1c0 4.6 2 6.4 2.7 10.1.3 1.9.6 4.3 2 4.3 1.7 0 1.5-3.1 4.9-3.1s3.2 3.1 4.9 3.1c1.4 0 1.7-2.4 2-4.3.7-3.7 2.7-5.5 2.7-10.1 0-2.7-1.6-4.9-4.7-4.9-1.9 0-3.4.7-4.9 2Z" fill="#fff"/></svg></span><span><b>Zuri Dental Studio</b><small>Westlands · Nairobi</small></span></a>
+        <p>Gentle, honest dentistry for Nairobi families — braces, implants, whitening and everyday care on Riverside Drive, Westlands.</p>
+      </div>
+      <div><h4>Treatments</h4><a href="#treatments">Crowns &amp; implants</a><a href="#whitening">Teeth whitening</a><a href="#treatments">Braces &amp; aligners</a><a href="#treatments">Gum care</a><a href="#treatments">Kids dentistry</a></div>
+      <div><h4>Clinic</h4><a href="#why">Why Zuri</a><a href="#prices">Prices &amp; plans</a><a href="#team">Our dentists</a><a href="#reviews">Patient reviews</a><a href="#faq">FAQ</a></div>
+      <div><h4>Contact</h4><a href="tel:+254140889797">+254 140 889797</a><a href="#book">Book on WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Riverside+Drive+Westlands+Nairobi" target="_blank" rel="noopener">Riverside Dr, Westlands</a><a href="#book">Mon–Fri 8–6 · Sat 9–4</a></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Zuri Dental Studio, Nairobi. All rights reserved.</span><span>Demo website concept — Zuri Dental Studio</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/254140889797?text=Hello%20Zuri%20Dental%20Studio%2C%20I%27d%20like%20to%20book%20a%20dental%20appointment." target="_blank" rel="noopener" aria-label="Chat with Zuri Dental Studio on WhatsApp"><svg width="29" height="29" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
+
+<script>
+// Mobile menu
+var burger=document.getElementById('burger'), mm=document.getElementById('mobileMenu');
+burger.addEventListener('click',function(){var open=mm.classList.toggle('open');burger.setAttribute('aria-expanded',open);});
+mm.addEventListener('click',function(e){if(e.target.tagName==='A'){mm.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){var item=q.parentElement,was=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(function(i){i.classList.remove('open')});if(!was)item.classList.add('open');});});
+// Animated counters + bars
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fmt(n){return n.toLocaleString('en-KE');}
+var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(!en.isIntersecting)return;var el=en.target;io.unobserve(el);
+  if(el.dataset.count!==undefined){var target=+el.dataset.count;if(reduced){el.textContent=fmt(target);return;}var t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1);el.textContent=fmt(Math.round(target*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
+  if(el.dataset.w){el.style.width=el.dataset.w+'%';}
+});},{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(function(el){io.observe(el);});
+document.querySelectorAll('.fill').forEach(function(el){io.observe(el);});
+// Before / after slider
+var ba=document.getElementById('baBox'), after=document.getElementById('baAfter'), handle=document.getElementById('baHandle'), knob=document.getElementById('baKnob');
+function setBA(pct){pct=Math.max(4,Math.min(96,pct));after.style.clipPath='inset(0 0 0 '+pct+'%)';handle.style.left=pct+'%';knob.style.left=pct+'%';ba.setAttribute('aria-valuenow',Math.round(pct));}
+setBA(55);
+function baFromEvent(e){var r=ba.getBoundingClientRect();var x=(e.touches?e.touches[0].clientX:e.clientX);setBA((x-r.left)/r.width*100);}
+var dragging=false;
+ba.addEventListener('pointerdown',function(e){dragging=true;ba.setPointerCapture(e.pointerId);baFromEvent(e);});
+ba.addEventListener('pointermove',function(e){if(dragging)baFromEvent(e);});
+ba.addEventListener('pointerup',function(){dragging=false;});
+ba.addEventListener('keydown',function(e){var v=+ba.getAttribute('aria-valuenow');if(e.key==='ArrowLeft'){setBA(v-4);e.preventDefault();}if(e.key==='ArrowRight'){setBA(v+4);e.preventDefault();}});
+// Pricing toggle
+var tgM=document.getElementById('tgMonthly'), tgA=document.getElementById('tgAnnual');
+function setBilling(annual){tgM.classList.toggle('on',!annual);tgA.classList.toggle('on',annual);
+  document.querySelectorAll('[data-m]').forEach(function(el){el.textContent=(+(annual?el.dataset.a:el.dataset.m)).toLocaleString('en-KE');});
+  document.querySelectorAll('.plan .per').forEach(function(el){el.textContent=annual?' / year':' / month';});}
+tgM.addEventListener('click',function(){setBilling(false);});
+tgA.addEventListener('click',function(){setBilling(true);});
+// Booking form -> WhatsApp
+var dateInput=document.getElementById('fDate');
+if(dateInput){var today=new Date();dateInput.min=today.toISOString().split('T')[0];}
+document.getElementById('bookForm').addEventListener('submit',function(e){e.preventDefault();
+  var name=document.getElementById('fName').value.trim(), phone=document.getElementById('fPhone').value.trim(),
+      treat=document.getElementById('fTreat').value, date=dateInput.value, note=document.getElementById('fNote').value.trim();
+  var msg='Hello Zuri Dental Studio, I would like to book an appointment.\n\nName: '+name+'\nPhone: '+phone+'\nTreatment: '+treat+(date?'\nPreferred date: '+date:'')+(note?'\nNote: '+note:'');
+  document.getElementById('formOk').classList.add('show');
+  window.open('https://wa.me/254140889797?text='+encodeURIComponent(msg),'_blank');
+});
+</script>
+</body>
+</html>
